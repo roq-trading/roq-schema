@@ -1,7 +1,7 @@
 {
   "name": "roq/TradeCondition",
   "type": "enum_bit_32",
-  "comment": "Enumeration of trade conditions",
+  "comment": "Enumeration of trade condition flags",
   "values": [
     {
       "name": "ImpliedMatching",

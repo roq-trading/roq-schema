@@ -1,7 +1,7 @@
 {
   "name": "roq/Encoding",
   "type": "enum_bit_32",
-  "comment": "Enumeration of message encoding types (informational, only)",
+  "comment": "Enumeration of message encoding type flags (informational, only)",
   "values": [
     {
       "name": "FIX",

@@ -1,7 +1,7 @@
 {
   "name": "roq/Filter",
   "type": "enum_bit_64",
-  "comment": "Enumeration of filter fields",
+  "comment": "Enumeration of filter field flags",
   "values": [
     {
       "name": "Account",
