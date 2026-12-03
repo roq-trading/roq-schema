@@ -394,6 +394,7 @@
       <choice name="Trade" description="Position">39</choice>
       <choice name="Position" description="Position">40</choice>
       <choice name="Funds" description="Funds">41</choice>
+      <choice name="BatchOrder" description="BatchOrder">42</choice>
     </set>
   </types>
   <!-- messages -->

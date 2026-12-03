@@ -299,6 +299,7 @@ enum SupportType:uint32 {
   Trade = 2097152,
   Position = 4194304,
   Funds = 268435456,
+  BatchOrder = 16777216,
 }
 enum TimeInForce:uint8 {
   Undefined,

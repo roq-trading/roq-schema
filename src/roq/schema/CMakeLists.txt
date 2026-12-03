@@ -12,6 +12,7 @@ set(SOURCES
     AddMarket.json
     AddRoutes.json
     Bar.json
+    Batch.json
     BatchBegin.json
     BatchEnd.json
     BufferCapacity.json

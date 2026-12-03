@@ -87,6 +87,11 @@
       "name": "Funds",
       "position": 28,
       "comment": "Funds"
+    },
+    {
+      "name": "BatchOrder",
+      "position": 24,
+      "comment": "Batch order"
     }
   ]
 }

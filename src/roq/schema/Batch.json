@@ -1,0 +1,15 @@
+{
+  "name": "roq/Batch",
+  "type": "enum",
+  "comment": "Enumeration of batch control types",
+  "values": [
+    {
+      "name": "Continue",
+      "comment": "Continue"
+    },
+    {
+      "name": "Commit",
+      "comment": "Commit"
+    }
+  ]
+}
